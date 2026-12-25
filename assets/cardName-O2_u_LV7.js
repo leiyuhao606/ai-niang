@@ -1,0 +1,1 @@
+import{d as e}from"./index-0VmjG0zH.js";function t(t,n){let r=t&&typeof t==`object`?t:null,i=(typeof t==`string`?t:``)||(n!=null&&n!==``?String(n):``);return!r&&i&&e[i]&&(r=e[i]),r&&(r.displayName||r.name||r.modelKey)||i||`未知型号`}export{t};
